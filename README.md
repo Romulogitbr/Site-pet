@@ -1,4 +1,4 @@
-<img src="https://github.com/Romulogitbr/Site-pet/blob/main/Assets/logo_pet.jpg?raw=true" alt="foto-logo" height="150" width="160" />
+<img src="https://github.com/Romulogitbr/Site-pet/blob/main/Assets/logo_pet.jpg?raw=true" alt="foto-logo" height="200" width="210" />
 
 <h1> Site PET <h1>
 
