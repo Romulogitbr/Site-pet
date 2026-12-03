@@ -3,7 +3,7 @@
 <br>
 
 <p> Abertura de um site para petshop. 
-Encontro de tecnologias simples mas com resultados harmonicamente e agradáveis.</p>
+Encontro de tecnologias simples mas com resultados harmonicamente coesos.</p>
 
 <h2> Tecnologias utilizadas </h2>
 
